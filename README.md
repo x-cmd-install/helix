@@ -14,11 +14,11 @@ x install helix
 
 ## Code insight
 
-Total: **152,465** lines of code across **1694** files in the top 5 languages.
+Total: **152,683** lines of code across **1696** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 85,294 | 5,323 | 11,443 | 252 |
+| Rust | 85,512 | 5,340 | 11,453 | 254 |
 | Scheme | 39,089 | 4,613 | 9,195 | 1193 |
 | Toml | 24,957 | 2,083 | 3,778 | 241 |
 | Nix | 376 | 189 | 30 | 7 |
@@ -33,27 +33,27 @@ Total: **152,465** lines of code across **1694** files in the top 5 languages.
 ## Release
 
 - **Latest**: `25.07.1` (2025-07-18)
-- **Last commit**: 2026-11-20
+- **Last commit**: 2026-11-30
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 47,092 · **Forks**: 3,971 · **Open issues**: 6,011 · **Contributors**: 1,292
+- **Stars**: 47,151 · **Forks**: 3,978 · **Open issues**: 6,013 · **Contributors**: 1,292
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 4885 · **Open PRs**: 642 · **Closed issues**: 4879 · **Open issues**: 1132 · **Commits**: 7776
+- **Releases**: 30 · **Merged PRs**: 4885 · **Open PRs**: 646 · **Closed issues**: 4880 · **Open issues**: 1133 · **Commits**: 7796
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 1 | 40 | 2 | 18 | 80 |
-| last60d | 2026-09-30 | 0 | 3 | 97 | 9 | 34 | 81 |
-| 90d | 2026-08-31 | 0 | 4 | 144 | 13 | 47 | 86 |
-| last180d | 2026-06-02 | 0 | 64 | 255 | 49 | 108 | 272 |
-| 360d | 2025-12-04 | 0 | 399 | 351 | 160 | 263 | 713 |
-| last720d | 2024-12-09 | 4 | 1131 | 499 | 772 | 596 | 1694 |
+| 30d | 2026-11-01 | 0 | 1 | 40 | 3 | 15 | 100 |
+| last60d | 2026-10-02 | 0 | 1 | 90 | 9 | 34 | 100 |
+| 90d | 2026-09-02 | 0 | 4 | 146 | 14 | 46 | 106 |
+| last180d | 2026-06-04 | 0 | 61 | 258 | 50 | 109 | 232 |
+| 360d | 2025-12-06 | 0 | 394 | 355 | 160 | 260 | 723 |
+| last720d | 2024-12-11 | 4 | 1126 | 502 | 771 | 596 | 1709 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for helix lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:49:38Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:36:25Z._
