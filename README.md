@@ -38,22 +38,22 @@ Total: **152,683** lines of code across **1696** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 47,336 · **Forks**: 3,997 · **Open issues**: 6,016 · **Contributors**: 1,292
+- **Stars**: 47,350 · **Forks**: 3,999 · **Open issues**: 6,017 · **Contributors**: 1,292
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 4885 · **Open PRs**: 656 · **Closed issues**: 4881 · **Open issues**: 1135 · **Commits**: 7796
+- **Releases**: 30 · **Merged PRs**: 4885 · **Open PRs**: 657 · **Closed issues**: 4881 · **Open issues**: 1136 · **Commits**: 7796
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 1 | 47 | 3 | 10 | 87 |
-| last60d | 2026-10-09 | 0 | 1 | 89 | 7 | 32 | 100 |
-| 90d | 2026-09-09 | 0 | 4 | 152 | 14 | 45 | 106 |
-| last180d | 2026-06-11 | 0 | 51 | 266 | 46 | 108 | 217 |
-| 360d | 2025-12-13 | 0 | 386 | 364 | 158 | 250 | 707 |
-| last720d | 2024-12-18 | 4 | 1112 | 512 | 757 | 595 | 1688 |
+| 30d | 2026-11-09 | 0 | 1 | 47 | 3 | 9 | 87 |
+| last60d | 2026-10-10 | 0 | 1 | 88 | 7 | 33 | 100 |
+| 90d | 2026-09-10 | 0 | 4 | 151 | 14 | 46 | 106 |
+| last180d | 2026-06-12 | 0 | 51 | 267 | 45 | 109 | 217 |
+| 360d | 2025-12-14 | 0 | 384 | 365 | 158 | 248 | 707 |
+| last720d | 2024-12-19 | 4 | 1109 | 512 | 756 | 595 | 1683 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for helix lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:41:00Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:15:05Z._
